@@ -1,0 +1,69 @@
+{
+  "video": "03-reranking.mp4",
+  "technique": "rerank",
+  "duration_s": 69.36,
+  "size": {
+    "width": 1920,
+    "height": 1080
+  },
+  "fps": 25,
+  "questions": [
+    "What is the re-entry interval after a field has been sprayed with mancozeb?",
+    "What should an operator do when the HT-450 shows code F-12?"
+  ],
+  "events": [
+    {
+      "t": 0.0,
+      "event": "start (intro caption)"
+    },
+    {
+      "t": 4.9,
+      "event": "q1: start typing"
+    },
+    {
+      "t": 10.6,
+      "event": "q1: answer shown"
+    },
+    {
+      "t": 24.12,
+      "event": "q1: trace opened"
+    },
+    {
+      "t": 34.59,
+      "event": "q1: trace closed"
+    },
+    {
+      "t": 37.04,
+      "event": "q2: start typing"
+    },
+    {
+      "t": 42.09,
+      "event": "q2: answer shown"
+    },
+    {
+      "t": 54.86,
+      "event": "q2: trace opened"
+    },
+    {
+      "t": 65.67,
+      "event": "q2: trace closed"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 10.6,
+      "text": "Reranking fetches 20 candidates with vector search, then a cross-encoder reads question + chunk together and keeps the best 5. Next: we ask a question."
+    },
+    {
+      "start": 10.6,
+      "end": 42.09,
+      "text": "Question 1 of 2. Does well: the cross-encoder reads the question and each chunk together, and moves the chemical-safety chunk with the re-entry table from rank 3 to rank 1. ↓ Open the trace to see the ranking before vs after the cross-encoder, and how far each chunk moved."
+    },
+    {
+      "start": 42.09,
+      "end": 69.36,
+      "text": "Question 2 of 2. Limitation: this general-purpose cross-encoder (trained on web search) ranks a booking-policy chunk about operators first and drops the F-12 procedure steps from the top 5; only the fault-code table row is left. Reranking can hurt. ↓ Open the trace to see the ranking before vs after the cross-encoder, and how far each chunk moved."
+    }
+  ]
+}

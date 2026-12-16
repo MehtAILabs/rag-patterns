@@ -1,0 +1,69 @@
+{
+  "video": "05-multi-query-rag-fusion.mp4",
+  "technique": "multi_query",
+  "duration_s": 67.84,
+  "size": {
+    "width": 1920,
+    "height": 1080
+  },
+  "fps": 25,
+  "questions": [
+    "Who should I call if a pivot irrigating Zone A stops with ALARM 3?",
+    "How far in advance can an Associate Member book the Granmaster CX-9 combine, and what does it cost per hectare?"
+  ],
+  "events": [
+    {
+      "t": 0.0,
+      "event": "start (intro caption)"
+    },
+    {
+      "t": 4.9,
+      "event": "q1: start typing"
+    },
+    {
+      "t": 8.86,
+      "event": "q1: answer shown"
+    },
+    {
+      "t": 22.36,
+      "event": "q1: trace opened"
+    },
+    {
+      "t": 32.28,
+      "event": "q1: trace closed"
+    },
+    {
+      "t": 34.74,
+      "event": "q2: start typing"
+    },
+    {
+      "t": 40.77,
+      "event": "q2: answer shown"
+    },
+    {
+      "t": 53.54,
+      "event": "q2: trace opened"
+    },
+    {
+      "t": 64.13,
+      "event": "q2: trace closed"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 8.86,
+      "text": "Multi-query / RAG-Fusion: an LLM writes several search queries, each is searched, and the rankings are fused. Next: we ask a question."
+    },
+    {
+      "start": 8.86,
+      "end": 40.77,
+      "text": "Question 1 of 2. Does well: the LLM's queries q3 and q1 rank the staff directory 1st and 4th, so it makes the fused top 5 (naive RAG ranks it 7th), and the answer names the Equipment & Workshop Manager, though not the person. This varies: in 4 of 9 fresh runs a query reached the directory. ↓ Open the trace to see the generated queries, each query's own results, and the merged ranking."
+    },
+    {
+      "start": 40.77,
+      "end": 67.84,
+      "text": "Question 2 of 2. Limitation: query q2 ('Granmaster CX-9 combine hire rate per hectare') finds the price list at rank 2, but no other query finds it. RRF rewards chunks that several queries agree on, so the price list drops out of the top 5 and the answer says the per-hectare cost is not in the passages. ↓ Open the trace to see the generated queries, each query's own results, and the merged ranking."
+    }
+  ]
+}

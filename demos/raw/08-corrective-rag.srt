@@ -1,0 +1,46 @@
+1
+00:00:00,000 --> 00:00:02,927
+Corrective RAG grades every retrieved chunk for relevance;
+
+2
+00:00:02,927 --> 00:00:08,530
+if none pass it retries with a rewritten query, and if that
+fails it says 'not found'. Next: we ask a question.
+
+3
+00:00:08,530 --> 00:00:14,542
+Question 1 of 2. Does well: all 5 chunks are graded not
+relevant,
+
+4
+00:00:14,542 --> 00:00:20,278
+so the LLM rewrites the query and a hybrid search tries again.
+
+5
+00:00:20,278 --> 00:00:27,308
+Nothing passes, so it says 'not found' without ever calling the
+answer step.
+
+6
+00:00:27,308 --> 00:00:34,060
+↓ Open the trace to see the relevance grades, the decision and
+the retry.
+
+7
+00:00:34,060 --> 00:00:40,339
+Question 2 of 2. Limitation: the grader is right that 4 of the 5
+chunks are not about the AGM,
+
+8
+00:00:40,339 --> 00:00:48,422
+but grading can only remove chunks. One passed, so there is no
+retry, and the AGM's five resolutions never reach the LLM:
+
+9
+00:00:48,422 --> 00:00:52,163
+the answer says the formal resolutions are not recorded.
+
+10
+00:00:52,163 --> 00:00:57,040
+↓ Open the trace to see the relevance grades, the decision and
+the retry.

@@ -1,0 +1,20 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# local caches: embeddings, LanceDB tables, LLM responses, model downloads
+.cache/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# demo recording leftovers
+demos/*.webm
+test-results/
+
+.DS_Store

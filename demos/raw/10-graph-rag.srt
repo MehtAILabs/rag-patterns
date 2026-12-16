@@ -1,0 +1,52 @@
+1
+00:00:00,000 --> 00:00:04,029
+GraphRAG: an LLM extracted entities and relations from every
+section into a knowledge graph.
+
+2
+00:00:04,029 --> 00:00:09,110
+We expand two hops from the question's entities, and an LLM
+picks the facts that answer it. Next: we ask a question.
+
+3
+00:00:09,110 --> 00:00:18,947
+Question 1 of 2. Does well: the LLM picks 4 of 97 facts that
+chain Copperfield → Plot 7 → Cedar Hollow Farm ← Joseph Mbeki.
+
+4
+00:00:18,947 --> 00:00:25,345
+The last one comes from the staff directory, which vector search
+ranks only 6th.
+
+5
+00:00:25,345 --> 00:00:32,943
+The answer names Mbeki's farm, but hedges: the directory says he
+farms it, not that he owns it.
+
+6
+00:00:32,943 --> 00:00:41,180
+↓ Open the trace to see the entities found in the question, the
+subgraph, and the facts the LLM picked.
+
+7
+00:00:41,180 --> 00:00:45,109
+Question 2 of 2. Limitation: graph extraction is lossy.
+
+8
+00:00:45,109 --> 00:00:50,823
+No fact holds the apple temperature (it is in a table in the
+cold-store policy),
+
+9
+00:00:50,823 --> 00:00:59,180
+so the picked facts don't answer it, that section never reaches
+the context, and the answer says it couldn't find it.
+
+10
+00:00:59,180 --> 00:01:02,323
+Naive RAG gets this right in the eval (q02).
+
+11
+00:01:02,323 --> 00:01:09,680
+↓ Open the trace to see the entities found in the question, the
+subgraph, and the facts the LLM picked.

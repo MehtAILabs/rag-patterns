@@ -1,0 +1,54 @@
+1
+00:00:00,000 --> 00:00:03,380
+Hybrid search runs BM25 keyword search AND vector search,
+
+2
+00:00:03,380 --> 00:00:08,420
+then merges both rankings with reciprocal rank fusion (RRF).
+Next: we ask a question.
+
+3
+00:00:08,420 --> 00:00:19,853
+Question 1 of 2. Does well: BM25 matches the exact code 'F-12',
+so all three chunks of the F-12 procedure make the top 5,
+
+4
+00:00:19,853 --> 00:00:25,334
+including steps 4–5, which vector search alone ranked 7th.
+
+5
+00:00:25,334 --> 00:00:32,042
+↓ Open the trace to see the keyword ranking next to the vector
+ranking,
+
+6
+00:00:32,042 --> 00:00:36,200
+and the fused ranking with each list's rank.
+
+7
+00:00:36,200 --> 00:00:41,896
+Question 2 of 2. Limitation: BM25's top hits for 'young farmers'
+are about aphids and apple scab.
+
+8
+00:00:41,896 --> 00:00:47,827
+RRF rewards chunks found by BOTH lists, so chunks ranked
+15th–19th in each beat vector search's best.
+
+9
+00:00:47,827 --> 00:00:51,702
+The membership policy's Youth Grower section, with the fee
+waiver,
+
+10
+00:00:51,702 --> 00:00:55,167
+drops out: the answer finds the age limit, but no discount.
+
+11
+00:00:55,167 --> 00:00:59,336
+↓ Open the trace to see the keyword ranking next to the vector
+ranking,
+
+12
+00:00:59,336 --> 00:01:01,920
+and the fused ranking with each list's rank.

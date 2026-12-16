@@ -1,0 +1,42 @@
+1
+00:00:00,000 --> 00:00:03,604
+Reranking fetches 20 candidates with vector search,
+
+2
+00:00:03,604 --> 00:00:10,600
+then a cross-encoder reads question + chunk together and keeps
+the best 5. Next: we ask a question.
+
+3
+00:00:10,600 --> 00:00:20,942
+Question 1 of 2. Does well: the cross-encoder reads the question
+and each chunk together,
+
+4
+00:00:20,942 --> 00:00:30,470
+and moves the chemical-safety chunk with the re-entry table from
+rank 3 to rank 1.
+
+5
+00:00:30,470 --> 00:00:42,090
+↓ Open the trace to see the ranking before vs after the cross-
+encoder, and how far each chunk moved.
+
+6
+00:00:42,090 --> 00:00:47,055
+Question 2 of 2. Limitation: this general-purpose cross-encoder
+
+7
+00:00:47,055 --> 00:00:56,907
+(trained on web search) ranks a booking-policy chunk about
+operators first and drops the F-12 procedure steps from the top
+5;
+
+8
+00:00:56,907 --> 00:01:01,478
+only the fault-code table row is left. Reranking can hurt.
+
+9
+00:01:01,478 --> 00:01:09,360
+↓ Open the trace to see the ranking before vs after the cross-
+encoder, and how far each chunk moved.

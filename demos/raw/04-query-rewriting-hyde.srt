@@ -1,0 +1,64 @@
+1
+00:00:00,000 --> 00:00:06,458
+Query rewriting + HyDE: an LLM rewrites the question and writes
+a hypothetical answer;
+
+2
+00:00:06,458 --> 00:00:11,790
+we search with all three and fuse the results. Next: we ask a
+question.
+
+3
+00:00:11,790 --> 00:00:16,804
+Question 1 of 2. Strength, partly: the question never names the
+TL-2 harvester.
+
+4
+00:00:16,804 --> 00:00:20,549
+The original question ranks the TL-2 wash-down section 7th;
+
+5
+00:00:20,549 --> 00:00:26,706
+the rewrite and the hypothetical answer rank it 4th, so it makes
+the top 5 (naive RAG misses it).
+
+6
+00:00:26,706 --> 00:00:32,610
+But only the section's opening comes back, not the four steps,
+so the answer can't list them.
+
+7
+00:00:32,610 --> 00:00:36,862
+↓ Open the trace to see the original question, the rewritten
+query,
+
+8
+00:00:36,862 --> 00:00:40,290
+the hypothetical document and what each one retrieves.
+
+9
+00:00:40,290 --> 00:00:44,198
+Question 2 of 2. Limitation: naive RAG answers this one well.
+
+10
+00:00:44,198 --> 00:00:49,517
+Here the hypothetical answer invents an age limit of 35 (the
+real one is under 30),
+
+11
+00:00:49,517 --> 00:00:56,116
+the rewrite pulls in general membership text, and the chunk with
+the fee waiver drops out of the top 5.
+
+12
+00:00:56,116 --> 00:00:58,807
+The answer can't say what the discount is.
+
+13
+00:00:58,807 --> 00:01:03,100
+↓ Open the trace to see the original question, the rewritten
+query,
+
+14
+00:01:03,100 --> 00:01:06,560
+the hypothetical document and what each one retrieves.

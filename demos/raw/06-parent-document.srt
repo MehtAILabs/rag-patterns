@@ -1,0 +1,38 @@
+1
+00:00:00,000 --> 00:00:04,106
+Parent-document retrieval searches small 300-character chunks,
+
+2
+00:00:04,106 --> 00:00:10,000
+then returns the whole section (the parent) each one belongs to.
+Next: we ask a question.
+
+3
+00:00:10,000 --> 00:00:21,261
+Question 1 of 2. Does well: naive RAG only finds the end of the
+TL-2 wash-down section, after the steps.
+
+4
+00:00:21,261 --> 00:00:30,248
+Here one small chunk matches and the whole section comes back,
+with all four steps.
+
+5
+00:00:30,248 --> 00:00:40,860
+↓ Open the trace to see the small chunk that matched and the
+parent section returned in its place.
+
+6
+00:00:40,860 --> 00:00:50,224
+Question 2 of 2. Limitation: the tiny chunks match short passing
+mentions of the AGM in other documents,
+
+7
+00:00:50,224 --> 00:00:58,417
+and the AGM minutes themselves are not in the top 5 (naive RAG's
+larger chunks found them).
+
+8
+00:00:58,417 --> 00:01:07,240
+↓ Open the trace to see the small chunk that matched and the
+parent section returned in its place.

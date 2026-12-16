@@ -1,0 +1,44 @@
+1
+00:00:00,000 --> 00:00:08,860
+Multi-query / RAG-Fusion: an LLM writes several search queries,
+each is searched, and the rankings are fused. Next: we ask a
+question.
+
+2
+00:00:08,860 --> 00:00:18,915
+Question 1 of 2. Does well: the LLM's queries q3 and q1 rank the
+staff directory 1st and 4th, so it makes the fused top 5
+
+3
+00:00:18,915 --> 00:00:27,474
+(naive RAG ranks it 7th), and the answer names the Equipment &
+Workshop Manager, though not the person.
+
+4
+00:00:27,474 --> 00:00:32,793
+This varies: in 4 of 9 fresh runs a query reached the directory.
+
+5
+00:00:32,793 --> 00:00:40,770
+↓ Open the trace to see the generated queries, each query's own
+results, and the merged ranking.
+
+6
+00:00:40,770 --> 00:00:48,864
+Question 2 of 2. Limitation: query q2 ('Granmaster CX-9 combine
+hire rate per hectare') finds the price list at rank 2,
+
+7
+00:00:48,864 --> 00:00:54,169
+but no other query finds it. RRF rewards chunks that several
+queries agree on,
+
+8
+00:00:54,169 --> 00:01:01,311
+so the price list drops out of the top 5 and the answer says the
+per-hectare cost is not in the passages.
+
+9
+00:01:01,311 --> 00:01:07,840
+↓ Open the trace to see the generated queries, each query's own
+results, and the merged ranking.

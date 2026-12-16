@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:08,170
+Naive RAG embeds the question, finds the 5 most similar chunks
+by cosine similarity and answers from them. Next: we ask a
+question.
+
+2
+00:00:08,170 --> 00:00:16,777
+Question 1 of 2. Does well: the question uses the wheat guide's
+own words,
+
+3
+00:00:16,777 --> 00:00:27,244
+so all 5 chunks come from that guide, including the Drilling
+section that holds the depth.
+
+4
+00:00:27,244 --> 00:00:36,200
+↓ Open the trace to see each retrieved chunk and its cosine-
+similarity score.
+
+5
+00:00:36,200 --> 00:00:44,551
+Question 2 of 2. Limitation: all 5 chunks come from the CP-3
+pivot manual, but not the one with the ALARM 3 steps
+
+6
+00:00:44,551 --> 00:00:47,876
+(report to the Equipment & Workshop Manager),
+
+7
+00:00:47,876 --> 00:00:53,123
+and the staff directory with the name and extension is never
+retrieved.
+
+8
+00:00:53,123 --> 00:01:01,400
+The answer can't say whom to call. ↓ Open the trace to see each
+retrieved chunk and its cosine-similarity score.

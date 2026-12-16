@@ -1,0 +1,508 @@
+[
+  {
+    "technique": "naive",
+    "number": 1,
+    "title": "Naive RAG",
+    "status": "complete",
+    "n": 30,
+    "hit_rate": 1.0,
+    "mrr": 0.7790123456790125,
+    "recall": 0.882716049382716,
+    "correctness": 3.6666666666666665,
+    "judged": 30,
+    "correct_refusals": 3,
+    "false_refusals": 5,
+    "n_unanswerable": 3,
+    "latency_s": 1.8292313790333594,
+    "tokens": 2120.766666666667,
+    "cost_usd": 0.0003354233333333334,
+    "index_cost_usd": 0.0,
+    "errors": 0,
+    "by_type": {
+      "lookup": {
+        "recall": 1.0,
+        "correctness": 4.285714285714286
+      },
+      "keyword": {
+        "recall": 1.0,
+        "correctness": 4.2
+      },
+      "multi-hop": {
+        "recall": 0.6904761904761905,
+        "correctness": 3.142857142857143
+      },
+      "vague": {
+        "recall": 0.875,
+        "correctness": 3.5
+      },
+      "summary": {
+        "recall": 0.875,
+        "correctness": 2.0
+      },
+      "unanswerable": {
+        "recall": null,
+        "correctness": 5.0
+      }
+    }
+  },
+  {
+    "technique": "hybrid",
+    "number": 2,
+    "title": "Hybrid search (BM25 + vector, RRF)",
+    "status": "complete",
+    "n": 30,
+    "hit_rate": 0.9259259259259259,
+    "mrr": 0.7993827160493827,
+    "recall": 0.8117283950617284,
+    "correctness": 3.566666666666667,
+    "judged": 30,
+    "correct_refusals": 3,
+    "false_refusals": 7,
+    "n_unanswerable": 3,
+    "latency_s": 1.636064724033391,
+    "tokens": 2124.4666666666667,
+    "cost_usd": 0.00033508666666666665,
+    "index_cost_usd": 0.0,
+    "errors": 0,
+    "by_type": {
+      "lookup": {
+        "recall": 0.8571428571428571,
+        "correctness": 4.285714285714286
+      },
+      "keyword": {
+        "recall": 1.0,
+        "correctness": 4.4
+      },
+      "multi-hop": {
+        "recall": 0.6666666666666667,
+        "correctness": 3.0
+      },
+      "vague": {
+        "recall": 0.75,
+        "correctness": 2.75
+      },
+      "summary": {
+        "recall": 0.8125,
+        "correctness": 2.0
+      },
+      "unanswerable": {
+        "recall": null,
+        "correctness": 5.0
+      }
+    }
+  },
+  {
+    "technique": "rerank",
+    "number": 3,
+    "title": "Reranking (retrieve 20 \u2192 cross-encoder \u2192 top 5)",
+    "status": "complete",
+    "n": 30,
+    "hit_rate": 1.0,
+    "mrr": 0.8796296296296297,
+    "recall": 0.8888888888888888,
+    "correctness": 3.6333333333333333,
+    "judged": 30,
+    "correct_refusals": 3,
+    "false_refusals": 4,
+    "n_unanswerable": 3,
+    "latency_s": 4.062847442999987,
+    "tokens": 2127.633333333333,
+    "cost_usd": 0.00033945666666666667,
+    "index_cost_usd": 0.0,
+    "errors": 0,
+    "by_type": {
+      "lookup": {
+        "recall": 1.0,
+        "correctness": 4.0
+      },
+      "keyword": {
+        "recall": 1.0,
+        "correctness": 4.2
+      },
+      "multi-hop": {
+        "recall": 0.7142857142857143,
+        "correctness": 2.857142857142857
+      },
+      "vague": {
+        "recall": 0.875,
+        "correctness": 4.0
+      },
+      "summary": {
+        "recall": 0.875,
+        "correctness": 2.25
+      },
+      "unanswerable": {
+        "recall": null,
+        "correctness": 5.0
+      }
+    }
+  },
+  {
+    "technique": "hyde",
+    "number": 4,
+    "title": "Query rewriting + HyDE",
+    "status": "complete",
+    "n": 30,
+    "hit_rate": 0.9629629629629629,
+    "mrr": 0.7716049382716049,
+    "recall": 0.8333333333333334,
+    "correctness": 3.6,
+    "judged": 30,
+    "correct_refusals": 3,
+    "false_refusals": 3,
+    "n_unanswerable": 3,
+    "latency_s": 3.93278634226668,
+    "tokens": 2826.3333333333335,
+    "cost_usd": 0.00050086,
+    "index_cost_usd": 0.0,
+    "errors": 0,
+    "by_type": {
+      "lookup": {
+        "recall": 0.9523809523809524,
+        "correctness": 4.142857142857143
+      },
+      "keyword": {
+        "recall": 1.0,
+        "correctness": 4.2
+      },
+      "multi-hop": {
+        "recall": 0.6904761904761905,
+        "correctness": 2.857142857142857
+      },
+      "vague": {
+        "recall": 0.625,
+        "correctness": 3.25
+      },
+      "summary": {
+        "recall": 0.875,
+        "correctness": 2.5
+      },
+      "unanswerable": {
+        "recall": null,
+        "correctness": 5.0
+      }
+    }
+  },
+  {
+    "technique": "multi_query",
+    "number": 5,
+    "title": "Multi-query / RAG-Fusion",
+    "status": "complete",
+    "n": 30,
+    "hit_rate": 1.0,
+    "mrr": 0.7697530864197532,
+    "recall": 0.867283950617284,
+    "correctness": 3.9,
+    "judged": 30,
+    "correct_refusals": 3,
+    "false_refusals": 1,
+    "n_unanswerable": 3,
+    "latency_s": 3.0966340956667127,
+    "tokens": 2604.633333333333,
+    "cost_usd": 0.00041709,
+    "index_cost_usd": 0.0,
+    "errors": 0,
+    "by_type": {
+      "lookup": {
+        "recall": 1.0,
+        "correctness": 4.285714285714286
+      },
+      "keyword": {
+        "recall": 1.0,
+        "correctness": 4.6
+      },
+      "multi-hop": {
+        "recall": 0.6666666666666667,
+        "correctness": 3.2857142857142856
+      },
+      "vague": {
+        "recall": 0.875,
+        "correctness": 3.75
+      },
+      "summary": {
+        "recall": 0.8125,
+        "correctness": 2.75
+      },
+      "unanswerable": {
+        "recall": null,
+        "correctness": 5.0
+      }
+    }
+  },
+  {
+    "technique": "parent_document",
+    "number": 6,
+    "title": "Parent-document (small-to-big)",
+    "status": "complete",
+    "n": 30,
+    "hit_rate": 0.9629629629629629,
+    "mrr": 0.6969135802469135,
+    "recall": 0.8333333333333334,
+    "correctness": 3.433333333333333,
+    "judged": 30,
+    "correct_refusals": 3,
+    "false_refusals": 7,
+    "n_unanswerable": 3,
+    "latency_s": 1.728495791833408,
+    "tokens": 3087.0333333333333,
+    "cost_usd": 0.00043819666666666666,
+    "index_cost_usd": 0.0,
+    "errors": 0,
+    "by_type": {
+      "lookup": {
+        "recall": 1.0,
+        "correctness": 3.142857142857143
+      },
+      "keyword": {
+        "recall": 1.0,
+        "correctness": 4.0
+      },
+      "multi-hop": {
+        "recall": 0.6428571428571429,
+        "correctness": 2.857142857142857
+      },
+      "vague": {
+        "recall": 0.875,
+        "correctness": 4.0
+      },
+      "summary": {
+        "recall": 0.625,
+        "correctness": 2.5
+      },
+      "unanswerable": {
+        "recall": null,
+        "correctness": 5.0
+      }
+    }
+  },
+  {
+    "technique": "contextual",
+    "number": 7,
+    "title": "Contextual retrieval",
+    "status": "complete",
+    "n": 30,
+    "hit_rate": 1.0,
+    "mrr": 0.882716049382716,
+    "recall": 0.882716049382716,
+    "correctness": 3.933333333333333,
+    "judged": 30,
+    "correct_refusals": 3,
+    "false_refusals": 3,
+    "n_unanswerable": 3,
+    "latency_s": 1.4398325209999654,
+    "tokens": 2039.8,
+    "cost_usd": 0.00031056666666666666,
+    "index_cost_usd": 0.06761573000000001,
+    "errors": 0,
+    "by_type": {
+      "lookup": {
+        "recall": 1.0,
+        "correctness": 4.285714285714286
+      },
+      "keyword": {
+        "recall": 1.0,
+        "correctness": 4.6
+      },
+      "multi-hop": {
+        "recall": 0.6904761904761905,
+        "correctness": 3.5714285714285716
+      },
+      "vague": {
+        "recall": 0.875,
+        "correctness": 3.5
+      },
+      "summary": {
+        "recall": 0.875,
+        "correctness": 2.75
+      },
+      "unanswerable": {
+        "recall": null,
+        "correctness": 5.0
+      }
+    }
+  },
+  {
+    "technique": "corrective",
+    "number": 8,
+    "title": "Corrective RAG (grade \u2192 retry or 'not found')",
+    "status": "complete",
+    "n": 30,
+    "hit_rate": 0.9629629629629629,
+    "mrr": 0.9259259259259259,
+    "recall": 0.845679012345679,
+    "correctness": 3.533333333333333,
+    "judged": 30,
+    "correct_refusals": 3,
+    "false_refusals": 7,
+    "n_unanswerable": 3,
+    "latency_s": 4.317221260633316,
+    "tokens": 4235.633333333333,
+    "cost_usd": 0.0006707633333333334,
+    "index_cost_usd": 0.0,
+    "errors": 0,
+    "by_type": {
+      "lookup": {
+        "recall": 0.8571428571428571,
+        "correctness": 4.0
+      },
+      "keyword": {
+        "recall": 1.0,
+        "correctness": 4.0
+      },
+      "multi-hop": {
+        "recall": 0.6904761904761905,
+        "correctness": 2.857142857142857
+      },
+      "vague": {
+        "recall": 0.875,
+        "correctness": 3.75
+      },
+      "summary": {
+        "recall": 0.875,
+        "correctness": 2.0
+      },
+      "unanswerable": {
+        "recall": null,
+        "correctness": 5.0
+      }
+    }
+  },
+  {
+    "technique": "self_rag",
+    "number": 9,
+    "title": "Self-RAG answer check",
+    "status": "complete",
+    "n": 30,
+    "hit_rate": 1.0,
+    "mrr": 0.7790123456790125,
+    "recall": 0.882716049382716,
+    "correctness": 3.6333333333333333,
+    "judged": 30,
+    "correct_refusals": 3,
+    "false_refusals": 4,
+    "n_unanswerable": 3,
+    "latency_s": 5.450983919200028,
+    "tokens": 5406.033333333334,
+    "cost_usd": 0.0009385633333333334,
+    "index_cost_usd": 0.0,
+    "errors": 0,
+    "by_type": {
+      "lookup": {
+        "recall": 1.0,
+        "correctness": 4.285714285714286
+      },
+      "keyword": {
+        "recall": 1.0,
+        "correctness": 4.2
+      },
+      "multi-hop": {
+        "recall": 0.6904761904761905,
+        "correctness": 2.857142857142857
+      },
+      "vague": {
+        "recall": 0.875,
+        "correctness": 3.5
+      },
+      "summary": {
+        "recall": 0.875,
+        "correctness": 2.25
+      },
+      "unanswerable": {
+        "recall": null,
+        "correctness": 5.0
+      }
+    }
+  },
+  {
+    "technique": "graph_rag",
+    "number": 10,
+    "title": "GraphRAG (knowledge graph + vector)",
+    "status": "complete",
+    "n": 30,
+    "hit_rate": 1.0,
+    "mrr": 0.7388888888888888,
+    "recall": 0.8981481481481481,
+    "correctness": 3.966666666666667,
+    "judged": 30,
+    "correct_refusals": 3,
+    "false_refusals": 3,
+    "n_unanswerable": 3,
+    "latency_s": 4.072722954966684,
+    "tokens": 6367.3,
+    "cost_usd": 0.0008766233333333334,
+    "index_cost_usd": 0.1503350999999999,
+    "errors": 0,
+    "by_type": {
+      "lookup": {
+        "recall": 1.0,
+        "correctness": 3.5714285714285716
+      },
+      "keyword": {
+        "recall": 0.9,
+        "correctness": 5.0
+      },
+      "multi-hop": {
+        "recall": 0.8571428571428571,
+        "correctness": 3.5714285714285716
+      },
+      "vague": {
+        "recall": 0.875,
+        "correctness": 4.25
+      },
+      "summary": {
+        "recall": 0.8125,
+        "correctness": 3.0
+      },
+      "unanswerable": {
+        "recall": null,
+        "correctness": 5.0
+      }
+    }
+  },
+  {
+    "technique": "agentic",
+    "number": 11,
+    "title": "Agentic RAG (tool-using agent)",
+    "status": "complete",
+    "n": 30,
+    "hit_rate": 1.0,
+    "mrr": 0.95679012345679,
+    "recall": 0.9382716049382716,
+    "correctness": 4.466666666666667,
+    "judged": 30,
+    "correct_refusals": 3,
+    "false_refusals": 1,
+    "n_unanswerable": 3,
+    "latency_s": 4.941637828633373,
+    "tokens": 9670.2,
+    "cost_usd": 0.0012037133333333333,
+    "index_cost_usd": 0.1503350999999999,
+    "errors": 0,
+    "by_type": {
+      "lookup": {
+        "recall": 0.9523809523809524,
+        "correctness": 4.0
+      },
+      "keyword": {
+        "recall": 1.0,
+        "correctness": 5.0
+      },
+      "multi-hop": {
+        "recall": 0.880952380952381,
+        "correctness": 4.571428571428571
+      },
+      "vague": {
+        "recall": 1.0,
+        "correctness": 4.75
+      },
+      "summary": {
+        "recall": 0.875,
+        "correctness": 4.0
+      },
+      "unanswerable": {
+        "recall": null,
+        "correctness": 4.666666666666667
+      }
+    }
+  }
+]

@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:05,969
+Agentic RAG: an LLM agent decides which retriever to call
+(keyword,
+
+2
+00:00:05,969 --> 00:00:14,610
+vector, reranked, section reader, graph), reads the results and
+repeats. Next: we ask a question.
+
+3
+00:00:14,610 --> 00:00:23,563
+Question 1 of 2. Does well: the first search finds the CX-9 hire
+rate but not the booking window,
+
+4
+00:00:23,563 --> 00:00:30,301
+so the agent searches again for how far ahead Associate Members
+can book.
+
+5
+00:00:30,301 --> 00:00:34,824
+The answer has both: 10 days and $48 per hectare.
+
+6
+00:00:34,824 --> 00:00:39,439
+Multi-query RAG missed the price on this question.
+
+7
+00:00:39,439 --> 00:00:47,100
+↓ Open the trace to see the agent's step-by-step tool calls and
+what each returned.
+
+8
+00:00:47,100 --> 00:00:55,514
+Question 2 of 2. Limitation: in 3 tool calls the agent finds the
+directory's zone list and reads the alarm section,
+
+9
+00:00:55,514 --> 00:00:59,611
+which both say to call the Equipment & Workshop Manager.
+
+10
+00:00:59,611 --> 00:01:04,805
+It never looks up who holds that role, so there is no name or
+extension
+
+11
+00:01:04,805 --> 00:01:09,488
+(Samuel Whitfield, ext. 214), after about 6× naive RAG's tokens.
+
+12
+00:01:09,488 --> 00:01:15,560
+↓ Open the trace to see the agent's step-by-step tool calls and
+what each returned.

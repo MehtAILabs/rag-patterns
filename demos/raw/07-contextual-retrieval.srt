@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:02,146
+Contextual retrieval: when the index was built,
+
+2
+00:00:02,146 --> 00:00:05,387
+an LLM wrote one or two sentences situating each chunk in its
+document;
+
+3
+00:00:05,387 --> 00:00:08,400
+that context was embedded with the chunk. Next: we ask a
+question.
+
+4
+00:00:08,400 --> 00:00:18,519
+Question 1 of 2. Does well: with the added context, 4 of the top
+5 chunks come from the Zone B schedule (2 without).
+
+5
+00:00:18,519 --> 00:00:24,887
+The furrow-irrigation chunk for the gate S2 block rises from
+18th to 3rd,
+
+6
+00:00:24,887 --> 00:00:30,034
+because its context says which zone and gate it belongs to.
+
+7
+00:00:30,034 --> 00:00:36,141
+↓ Open the trace to see each chunk with and without its added
+context,
+
+8
+00:00:36,141 --> 00:00:39,630
+and the ranking with vs without context.
+
+9
+00:00:39,630 --> 00:00:45,709
+Question 2 of 2. Limitation: context helps each chunk stand
+alone, but the trial
+
+10
+00:00:45,709 --> 00:00:51,939
+(board minutes) and the farm's owner (staff directory) are in
+different documents.
+
+11
+00:00:51,939 --> 00:00:57,562
+The directory is not retrieved, and the answer stops at Cedar
+Hollow Farm.
+
+12
+00:00:57,562 --> 00:01:02,881
+↓ Open the trace to see each chunk with and without its added
+context,
+
+13
+00:01:02,881 --> 00:01:05,920
+and the ranking with vs without context.

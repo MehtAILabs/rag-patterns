@@ -1,0 +1,69 @@
+{
+  "video": "06-parent-document.mp4",
+  "technique": "parent_document",
+  "duration_s": 67.24,
+  "size": {
+    "width": 1920,
+    "height": 1080
+  },
+  "fps": 25,
+  "questions": [
+    "What cleaning steps must the Tuberlift TL-2 go through before leaving a blight-affected field?",
+    "Summarize the main decisions made at the 2026 AGM."
+  ],
+  "events": [
+    {
+      "t": 0.0,
+      "event": "start (intro caption)"
+    },
+    {
+      "t": 4.9,
+      "event": "q1: start typing"
+    },
+    {
+      "t": 10.0,
+      "event": "q1: answer shown"
+    },
+    {
+      "t": 23.26,
+      "event": "q1: trace opened"
+    },
+    {
+      "t": 35.13,
+      "event": "q1: trace closed"
+    },
+    {
+      "t": 37.57,
+      "event": "q2: start typing"
+    },
+    {
+      "t": 40.86,
+      "event": "q2: answer shown"
+    },
+    {
+      "t": 53.62,
+      "event": "q2: trace opened"
+    },
+    {
+      "t": 63.52,
+      "event": "q2: trace closed"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "Parent-document retrieval searches small 300-character chunks, then returns the whole section (the parent) each one belongs to. Next: we ask a question."
+    },
+    {
+      "start": 10.0,
+      "end": 40.86,
+      "text": "Question 1 of 2. Does well: naive RAG only finds the end of the TL-2 wash-down section, after the steps. Here one small chunk matches and the whole section comes back, with all four steps. ↓ Open the trace to see the small chunk that matched and the parent section returned in its place."
+    },
+    {
+      "start": 40.86,
+      "end": 67.24,
+      "text": "Question 2 of 2. Limitation: the tiny chunks match short passing mentions of the AGM in other documents, and the AGM minutes themselves are not in the top 5 (naive RAG's larger chunks found them). ↓ Open the trace to see the small chunk that matched and the parent section returned in its place."
+    }
+  ]
+}

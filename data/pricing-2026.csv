@@ -1,0 +1,38 @@
+item_code,category,item,unit,member_price_usd,non_member_price_usd,notes
+MEM-FULL-SHARE,membership,Full Member share (one-time),per member,1500.00,,repaid at par after 12 months' notice
+MEM-FULL-ANNUAL,membership,Full Member annual fee,per year,240.00,,from 1 July 2026 (previously 220.00)
+MEM-ASSOC-ANNUAL,membership,Associate Member annual fee,per year,90.00,,
+MEM-YOUTH-ANNUAL,membership,Youth Grower annual fee,per year,0.00,,"waived for first two years, then the fee of the member's tier"
+RENT-HT450-HR,equipment hire,Harrowfield HT-450 tractor,per engine hour,38.00,52.00,operator not included; Tractor Safety Level 2 required
+RENT-SP200-HA,equipment hire,AquaMist SP-200 sprayer,per hectare,11.00,15.00,tractor not included
+RENT-SD12-HA,equipment hire,Precisa SD-12 seed drill,per hectare,14.00,19.00,
+RENT-CX9-HA,equipment hire,Granmaster CX-9 combine with operator,per hectare,48.00,62.00,operator included
+RENT-TL2-HA,equipment hire,Tuberlift TL-2 potato harvester,per hectare,95.00,120.00,includes biosecurity wash-down
+SV-DRN-01,services,SkyScout D2 drone scouting with NDVI map,per hectare,6.50,9.00,minimum charge 20 ha
+SV-SOIL-BAS,services,Soil test ST-Basic,per sample,28.00,36.00,
+SV-SOIL-FUL,services,Soil test ST-Full,per sample,64.00,80.00,
+SV-CAL-SPR,services,Sprayer calibration visit (member's own sprayer),per visit,45.00,65.00,on-farm check by the workshop
+SV-AGR-VIS,services,Agronomy field visit,per visit,60.00,85.00,up to 2 hours on farm with the agronomy team
+CS-PAL-WK,cold storage,Kestrel Cold Store pallet space,per pallet per week,4.20,6.00,
+CS-CA-BIN,cold storage,Kestrel Cold Store controlled-atmosphere apple storage (Rooms 1–2),per bin per month,7.50,10.50,"apples only, book by 31 July"
+WATER-TRADE,water,Water trade admin fee,per trade,25.00,,"between members, max 20% of the seller's allocation"
+WATER-OVER,water,Water used over allocation,per ML,85.00,,penalty
+SEED-WW-AMB,seed,Winter wheat GF Amberline (certified seed),per kg,0.82,1.05,
+SEED-BAR-BRW,seed,Malting barley Brightwater (certified seed),per kg,0.78,1.00,
+SEED-BAR-COP,seed,Malting barley Copperfield (trial seed),per kg,1.20,,limited trial lots for the 2027 season; members only
+SEED-POT-RBR,seed,Seed potatoes Ridgeback Russet,per tonne,640.00,780.00,certified seed
+SEED-POT-LKG,seed,Seed potatoes Larkspur Gold,per tonne,690.00,840.00,certified seed
+SEED-CRN-GLK,seed,Sweet corn Golden Larkspur,per bag of 50 000 seeds,165.00,210.00,
+SEED-SOY-H12,seed,Soybean GF Haven S-12,per 25 kg bag,44.00,56.00,
+SEED-CAN-LKY,seed,Canola Larkspur Yellow hybrid,per kg,32.00,41.00,
+SEED-CC-RYV,seed,Cover crop rye–vetch mix,per kg,1.45,1.85,after potatoes and before spring crops
+SEED-CC-PHA,seed,Cover crop phacelia,per kg,6.80,8.60,
+FERT-UAN32,fertilizer,UAN 32 liquid nitrogen,per tonne,415.00,475.00,
+FERT-MAP,fertilizer,MAP 11-52-0,per tonne,760.00,845.00,
+FERT-POT,fertilizer,Potash 0-0-60 (muriate of potash),per tonne,520.00,590.00,
+CP-MANC,crop protection,Mancozeb protectant fungicide,per kg,9.80,12.40,"PD-101, PD-102 protectant"
+CP-CYMX-MZ,crop protection,Cymoxanil + mancozeb curative fungicide,per kg,18.50,23.20,PD-101 after a Smith Period
+CP-TRIAZ,crop protection,Triazole fungicide,per litre,24.00,30.00,"PD-207, PD-214"
+CP-VIRKON,crop protection,Virkon S disinfectant,per kg,21.00,26.50,for equipment biosecurity wash-downs
+MON-TRAP-PHE,monitoring,Pheromone trap with lure,per trap,14.00,18.00,"PD-305 corn earworm, PD-418 codling moth"
+MON-TRAP-VIN,monitoring,Vinegar trap for spotted wing drosophila,per trap,6.50,8.50,PD-503

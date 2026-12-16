@@ -1,0 +1,45 @@
+1
+00:00:00,000 --> 00:00:05,116
+Self-RAG-style answer check: after answering, the LLM checks
+every claim against the chunks it cites,
+
+2
+00:00:05,116 --> 00:00:09,370
+and the answer is rewritten once if a claim is unsupported.
+Next: we ask a question.
+
+3
+00:00:09,370 --> 00:00:19,538
+Question 1 of 2. Does well: the check flags one claim, because
+the early-blight chunk it cites never mentions tomatoes.
+
+4
+00:00:19,538 --> 00:00:25,690
+The answer is rewritten and checked again, and every claim is
+supported.
+
+5
+00:00:25,690 --> 00:00:32,099
+The rewrite also dropped two supported claims, so the overview
+got shorter.
+
+6
+00:00:32,099 --> 00:00:40,900
+↓ Open the trace to see the citation check, the claim-by-claim
+groundedness check and the cited chunks.
+
+7
+00:00:40,900 --> 00:00:49,046
+Question 2 of 2. Limitation: retrieval is the same as naive RAG,
+so the staff directory is never retrieved.
+
+8
+00:00:49,046 --> 00:00:56,506
+Every claim in the answer is supported, so the check keeps it,
+although it can't say whom to call.
+
+9
+00:00:56,506 --> 00:01:07,240
+Grounded is not the same as complete. ↓ Open the trace to see
+the citation check, the claim-by-claim groundedness check and
+the cited chunks.

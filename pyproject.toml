@@ -1,0 +1,44 @@
+[project]
+name = "rag-patterns"
+version = "0.1.0"
+description = "A working, side-by-side showcase of Retrieval-Augmented Generation techniques on one synthetic dataset."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.70",
+    "sentence-transformers>=3.0",
+    "lancedb>=0.17",
+    "pyarrow>=16",
+    "rank-bm25>=0.2.2",
+    "networkx>=3.2",
+    "streamlit>=1.40",
+    "pandas>=2.1",
+    "numpy>=1.26",
+    "python-dotenv>=1.0",
+    "pydantic>=2.6",
+]
+
+[project.scripts]
+rag-patterns = "rag_patterns.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "playwright>=1.45",
+    "imageio-ffmpeg>=0.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rag_patterns"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "llm: end-to-end test that calls the Anthropic API (skipped when ANTHROPIC_API_KEY is not set)",
+]
+addopts = "-ra"
